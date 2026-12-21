@@ -1,0 +1,13 @@
+{
+  "name": "planet-jumping-eco",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Planet Jumping — single-file cinematic space-portal experience",
+  "scripts": {
+    "dev": "serve . -l 5173",
+    "start": "serve . -l 5173"
+  },
+  "devDependencies": {
+    "serve": "^14.2.8"
+  }
+}
